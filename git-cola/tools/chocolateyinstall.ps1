@@ -4,8 +4,8 @@ $tempDir = (Get-Item $env:TEMP).FullName
 $packageArgs = @{
   packageName  = 'git-cola'
   fileFullPath = (Join-Path $tempDir "git-cola.zip")
-  url          = 'https://github.com/git-cola/git-cola/releases/download/v4.19.0/git-cola-4.19.0.windows.zip'
-  checksum     = 'b7f1e91ed246a4e00959a4146fda8822ee467a35e89e6447c81b1affa45d7d95'
+  url          = 'https://github.com/git-cola/git-cola/releases/download/v4.20.0/git-cola-4.20.0.windows.zip'
+  checksum     = 'ee0ce8d9a8343159b46aa8f57e7ca068de113d221c984ee37305d02a6fe90250'
   checksumType = 'sha256'
 }
 
