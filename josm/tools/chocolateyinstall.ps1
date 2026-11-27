@@ -3,8 +3,8 @@
 $packageArgs = @{
   packageName   = 'josm'
   fileType      = 'EXE'
-  url           = 'https://josm.openstreetmap.de/download/windows/josm-setup-19678-java25.exe'
-  checksum      = '6563ebdd2fe5ab6345cec31ac7951ca5f2003d80e80f6d901da47e96ce8c3a9e'
+  url           = 'https://josm.openstreetmap.de/download/windows/josm-setup-19700-java25.exe'
+  checksum      = '65c3d4abe259d526f390131b3d3283343db690d3f9ecc725ba8705b3262e13ef'
   checksumType  = 'sha256'
   silentArgs    = '/qn'
   validExitCodes= @(0)
